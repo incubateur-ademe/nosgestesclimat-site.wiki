@@ -7,33 +7,6 @@
 
 > For the model (test's questions) translation, please refer to this [file](https:/github.com/datagir/nosgestesclimat/blob/master/docs/translation.md).
 
----
-
-<!-- vim-markdown-toc GitLab -->
-
-* [Configuration](#configuration)
-    * [DeepL API key](#deepl-api-key)
-    * [Dev dependencies](#dev-dependencies)
-* [Workflows](#workflows)
-    * [Editing the source code](#editing-the-source-code)
-        * [Adding content](#adding-content)
-        * [Updating the translations](#updating-the-translations)
-            * [For non-tech users](#for-non-tech-users)
-    * [Adding a new language](#adding-a-new-language)
-* [Architecture](#architecture)
-* [Available scripts](#available-scripts)
-    * [`generate-ui.js`](#generate-uijs)
-    * [`translate-ui.js`](#translate-uijs)
-    * [`check-ui.js`](#check-uijs)
-    * [`translate-md.js`](#translate-mdjs)
-    * [`translate-faq.js`](#translate-faqjs)
-    * [`check-faq.js`](#check-faqjs)
-    * [`translate-releases.js`](#translate-releasesjs)
-
-<!-- vim-markdown-toc -->
-
----
-
 ## Configuration
 
 ### DeepL API key
