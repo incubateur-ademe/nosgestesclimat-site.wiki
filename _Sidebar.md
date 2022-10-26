@@ -1,6 +1,6 @@
 <div align="center">
   <br/>
-  <img src="https://nosgestesclimat.fr/images/petit-logo@2x.png" alt="Nos Gestes Climat logo" width="60" height="60">
+  <img src="https://nosgestesclimat.fr/images/petit-logo@2x.png" alt="Nos Gestes Climat logo" width="75" height="75">
 </div>
 
 ---
