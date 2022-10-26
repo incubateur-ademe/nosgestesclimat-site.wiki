@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://nosgestesclimat.fr/images/petit-logo@2x.png" alt="Nos Gestes Climat logo" width="50" height="50">
+  <img src="https://nosgestesclimat.fr/images/petit-logo@2x.png" alt="Nos Gestes Climat logo" width="100" height="100">
 </div>
 
 ---
@@ -20,5 +20,3 @@
 4. [**Publicodes**](https://github.com/datagir/nosgestesclimat-site/wiki/Publicodes)
    * [Custom mechanisms](https://github.com/datagir/nosgestesclimat-site/wiki/Publicodes#custom-mechanisms)
        * [`mosaic`](https://github.com/datagir/nosgestesclimat-site/wiki/mosaic)
-
----
