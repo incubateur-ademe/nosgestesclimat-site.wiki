@@ -1,6 +1,6 @@
 <div align="center">
   <br/>
-  <img src="https://nosgestesclimat.fr/images/petit-logo@2x.png" alt="Nos Gestes Climat logo" width="75" height="75">
+  <img src="https://nosgestesclimat.fr/images/petit-logo@2x.png" alt="Nos Gestes Climat logo" width="70" height="70">
   <br/>
 </div>
 
@@ -9,7 +9,7 @@
    * [You are a developer](https://github.com/datagir/nosgestesclimat-site/wiki#you-are-a-developer)
    * [You are a carbon expert](https://github.com/datagir/nosgestesclimat-site/wiki#you-are-a-non-tech-user)
 2. [**Documentation**](https://github.com/datagir/nosgestesclimat-site/wiki/Documentation)
-   * [docs/](https://github.com/datagir/nosgestesclimat-site/wiki/Documentation#docs)
+   * [Updating the wiki](https://github.com/datagir/nosgestesclimat-site/wiki/Documentation#docs)
 3. [**Translation**](https://github.com/datagir/nosgestesclimat-site/wiki/Translation)
    * [Configuration](https://github.com/datagir/nosgestesclimat-site/wiki/Translation#configuration)
    * [Workflows](https://github.com/datagir/nosgestesclimat-site/wiki/Translation#workflows)
@@ -20,3 +20,4 @@
 4. [**Publicodes**](https://github.com/datagir/nosgestesclimat-site/wiki/Publicodes)
    * [Custom mechanisms](https://github.com/datagir/nosgestesclimat-site/wiki/Publicodes#custom-mechanisms)
        * [`mosaic`](https://github.com/datagir/nosgestesclimat-site/wiki/mosaic)
+
