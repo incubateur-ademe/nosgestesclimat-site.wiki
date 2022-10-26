@@ -25,7 +25,7 @@ This wiki aims to help you navigate inside the documentation related to the
 NGC's website: [nosgestesclimat.fr](https://nosgestesclimat.fr). For information about the NGC's model itself (simulator
 questions, underlying computations, emission factors, etc...), please refer to
 the dedicated [wiki](https://github.com/datagir/nosgestesclimat/wiki) or explore
-the online [documentation](https://nosgestesclimat.fr/documentation?lang=en).
+the [documentation](https://nosgestesclimat.fr/documentation?lang=en) online.
 
 ### You are a carbon expert
 
