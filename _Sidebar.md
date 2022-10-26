@@ -1,6 +1,7 @@
 <div align="center">
   <br/>
   <img src="https://nosgestesclimat.fr/images/petit-logo@2x.png" alt="Nos Gestes Climat logo" width="75" height="75">
+  <br/>
 </div>
 
 1. [**Index**](https://github.com/datagir/nosgestesclimat-site/wiki)
