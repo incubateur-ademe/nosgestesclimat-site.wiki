@@ -3,8 +3,6 @@
   <img src="https://nosgestesclimat.fr/images/petit-logo@2x.png" alt="Nos Gestes Climat logo" width="75" height="75">
 </div>
 
----
-
 1. [**Index**](https://github.com/datagir/nosgestesclimat-site/wiki)
    * [You are a carbon expert](https://github.com/datagir/nosgestesclimat-site/wiki#you-are-a-carbon-expert)
    * [You are a developer](https://github.com/datagir/nosgestesclimat-site/wiki#you-are-a-developer)
