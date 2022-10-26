@@ -9,6 +9,8 @@
 
 ## Configuration
 
+Test
+
 ### DeepL API key
 
 To be able to run all available scripts you need to have defined the _env_
